@@ -1,0 +1,118 @@
+{
+  "pt": {
+    "cards": [
+      {
+        "titulo": "Obrigado! 🎉",
+        "mensagem": "Mais de 500 downloads! Isso só foi possível graças a você, colega. Muito obrigado por fazer parte dessa jornada! 🙏",
+        "botao_label": null,
+        "botao_url": null
+      },
+      {
+        "titulo": "Está gostando? ⭐",
+        "mensagem": "Já somos 14 avaliadores com nota 4.6★! Sua avaliação nos ajuda a crescer e trazer ainda mais melhorias para você! 💪",
+        "botao_label": "Avaliar na Play Store",
+        "botao_url": "https://play.google.com/store/apps/details?id=br.com.grupo.roletacorretor"
+      },
+      {
+        "titulo": "Algo não funcionou? 🤔",
+        "mensagem": "Conta pra gente o que aconteceu! Sua opinião é essencial para melhorarmos.",
+        "botao_label": "Enviar Feedback",
+        "botao_url": "mailto:contato@colegacorretor.com.br"
+      },
+      {
+        "titulo": "Conheça o BR AutoResponder 🚀",
+        "mensagem": "Automatize seu atendimento no WhatsApp, Instagram e Messenger. Não perca mais nenhum lead!",
+        "botao_label": "Instalar Agora",
+        "botao_url": "https://play.google.com/store/apps/details?id=br.com.colegacorretor.brautoresponder.basic"
+      }
+    ]
+  },
+  "en": {
+    "cards": [
+      {
+        "titulo": "Thank You! 🎉",
+        "mensagem": "Over 500 downloads! This was only possible thanks to you. Thank you for being part of this journey! 🙏",
+        "botao_label": null,
+        "botao_url": null
+      },
+      {
+        "titulo": "Enjoying the app? ⭐",
+        "mensagem": "We already have 14 reviewers with a 4.6★ rating! Your review helps us grow and keep improving. It only takes 10 seconds! 💪",
+        "botao_label": "Rate on Play Store",
+        "botao_url": "https://play.google.com/store/apps/details?id=br.com.grupo.roletacorretor"
+      },
+      {
+        "titulo": "Meet AutoFlow! 🚀",
+        "mensagem": "Automate your WhatsApp, Instagram and Messenger replies. Never miss a lead again!",
+        "botao_label": "Install Now",
+        "botao_url": "https://play.google.com/store/apps/details?id=br.com.colegacorretor.brautoresponder.basic"
+      }
+    ]
+  },
+  "de": {
+    "cards": [
+      {
+        "titulo": "Danke! 🎉",
+        "mensagem": "Über 500 Downloads! Das war nur dank Ihnen möglich. Vielen Dank, dass Sie Teil dieser Reise sind! 🙏",
+        "botao_label": null,
+        "botao_url": null
+      },
+      {
+        "titulo": "Gefällt Ihnen die App? ⭐",
+        "mensagem": "Wir haben bereits 14 Bewertungen mit 4.6★! Ihre Bewertung hilft uns zu wachsen. Es dauert nur 10 Sekunden! 💪",
+        "botao_label": "Im Play Store bewerten",
+        "botao_url": "https://play.google.com/store/apps/details?id=br.com.grupo.roletacorretor"
+      },
+      {
+        "titulo": "Entdecken Sie AutoFlow! 🚀",
+        "mensagem": "Automatisieren Sie Ihre WhatsApp- und Instagram-Antworten. Verpassen Sie keine Leads mehr!",
+        "botao_label": "Jetzt installieren",
+        "botao_url": "https://play.google.com/store/apps/details?id=br.com.colegacorretor.brautoresponder.basic"
+      }
+    ]
+  },
+  "es": {
+    "cards": [
+      {
+        "titulo": "¡Gracias! 🎉",
+        "mensagem": "¡Más de 500 descargas! Esto solo fue posible gracias a ti. ¡Gracias por ser parte de este viaje! 🙏",
+        "botao_label": null,
+        "botao_url": null
+      },
+      {
+        "titulo": "¿Te gusta la app? ⭐",
+        "mensagem": "¡Ya somos 14 evaluadores con nota 4.6★! Tu valoración nos ayuda a crecer y mejorar cada vez más! 💪",
+        "botao_label": "Valorar en Play Store",
+        "botao_url": "https://play.google.com/store/apps/details?id=br.com.grupo.roletacorretor"
+      },
+      {
+        "titulo": "¡Conoce AutoFlow! 🚀",
+        "mensagem": "Automatiza tus respuestas en WhatsApp, Instagram y Messenger. ¡No pierdas más leads!",
+        "botao_label": "Instalar Ahora",
+        "botao_url": "https://play.google.com/store/apps/details?id=br.com.colegacorretor.brautoresponder.basic"
+      }
+    ]
+  },
+  "fr": {
+    "cards": [
+      {
+        "titulo": "Merci! 🎉",
+        "mensagem": "Plus de 500 téléchargements! Cela n'a été possible que grâce à vous. Merci de faire partie de cette aventure! 🙏",
+        "botao_label": null,
+        "botao_url": null
+      },
+      {
+        "titulo": "Vous aimez l'app? ⭐",
+        "mensagem": "Nous avons déjà 14 évaluateurs avec une note de 4.6★! Votre avis nous aide à grandir et à nous améliorer! 💪",
+        "botao_label": "Noter sur Play Store",
+        "botao_url": "https://play.google.com/store/apps/details?id=br.com.grupo.roletacorretor"
+      },
+      {
+        "titulo": "Découvrez AutoFlow! 🚀",
+        "mensagem": "Automatisez vos réponses WhatsApp, Instagram et Messenger. Ne manquez plus aucun lead!",
+        "botao_label": "Installer Maintenant",
+        "botao_url": "https://play.google.com/store/apps/details?id=br.com.colegacorretor.brautoresponder.basic"
+      }
+    ]
+  }
+}
